@@ -4,7 +4,7 @@
 
 *Designed for Galaxy Books · Unofficial, independent Windows application*
 
-Galaxy Book Widgets is a customizable desktop widget application for Windows 11, inspired by the clean design and fluid interactions of Samsung One UI. It brings useful information and everyday controls together in a cohesive desktop experience, with careful attention to visual consistency, smooth movement, and practical productivity.
+Galaxy Book Widgets brings Samsung One UI-inspired desktop widgets to Windows 11. Designed for Samsung Galaxy Book laptops and Windows PCs, this unofficial application includes customizable widgets for weather, battery monitoring, music playback, calendar, reminders, prayer times, news, device care and digital wellbeing.
 
 
 # Screenshots
